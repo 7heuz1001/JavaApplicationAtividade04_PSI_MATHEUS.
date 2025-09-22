@@ -14,7 +14,7 @@ public class JavaApplicationAtividade04_PSI_MATHEUS {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+       System.out.println("Alteração feita para a Atividade 04!");
     }
-    
+
 }
